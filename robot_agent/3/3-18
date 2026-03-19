@@ -1,0 +1,12 @@
+import sys
+
+if "isaac_skills" in sys.modules:
+    del sys.modules["isaac_skills"]
+
+project_path = r"C:\Users\z004kyfx\Desktop\robot_agent"
+if project_path not in sys.path:
+    sys.path.append(project_path)
+
+print(open(r"C:\Users\z004kyfx\Desktop\robot_agent\isaac_skills.py").read().splitlines()[:10])
+
+exec(open(r"C:\Users\z004kyfx\Desktop\robot_agent\manual_test.py").read())
